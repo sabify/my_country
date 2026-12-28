@@ -24,7 +24,7 @@ proc-macro2 = { version = "1.0", features = ["span-locations"] }
 quote = "1.0"
 serde_yaml = "0.9"
 serde = { version = "1.0", features = ["derive"] }
-walkdir = "2.5"
+walkdir = "3.1"
 anyhow = "1.0"
 csv = "1.4"
 prettyplease = "0.3"
