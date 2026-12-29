@@ -1,7 +1,7 @@
 [package]
 name = "my_country"
 description = "Useful information about every country.  ISO 3166 (countries and states/subdivisions ), ISO 4217 (currency) and E.164 (phone numbers)."
-version = "0.1.22"
+version = "0.1.23"
 authors = ["Saber Haj Rabiee"]
 edition = "2024"
 license = "MIT OR Apache-2.0"
@@ -37,7 +37,7 @@ all-features = true
 rustdoc-args = ["--cfg", "docsrs"]
 
 [package.metadata.cargo-all-features]
-skip_feature_sets = [[]]           # prohibit empty feature list
+skip_feature_sets = [[]] # prohibit empty feature list
 max_combination_size = 2
 skip_optional_dependencies = false
 
@@ -295,7 +295,6 @@ currency_code_kzt = []
 currency_code_jod = []
 currency_code_sar = []
 currency_code_huf = []
-
 
 # Enable all Locales
 # Do not enable this unless you needed.
